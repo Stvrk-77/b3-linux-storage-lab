@@ -1,0 +1,2 @@
+71305a03cd3c2fabe83b1bb2330daae8ffdf712abb90da6ead3c5f59410b9a41  /etc/hostname
+71305a03cd3c2fabe83b1bb2330daae8ffdf712abb90da6ead3c5f59410b9a41  /tmp/recup.txt

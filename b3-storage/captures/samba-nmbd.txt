@@ -1,0 +1,14 @@
+● nmbd.service - Samba NMB Daemon
+     Loaded: loaded (/usr/lib/systemd/system/nmbd.service; enabled; preset: enabled)
+     Active: active (running) since Sun 2026-11-29 14:28:06 CET; 2min 58s ago
+ Invocation: 4bd8a67634e947e2a092c85d01ff0fe2
+       Docs: man:nmbd(8)
+             man:samba(7)
+             man:smb.conf(5)
+   Main PID: 2281 (nmbd)
+     Status: "nmbd: ready to serve connections..."
+      Tasks: 1 (limit: 2297)
+     Memory: 3.4M (peak: 3.7M)
+        CPU: 343ms
+     CGroup: /system.slice/nmbd.service
+             └─2281 /usr/sbin/nmbd --foreground --no-process-group

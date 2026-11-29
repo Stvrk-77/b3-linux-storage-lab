@@ -1,0 +1,2 @@
+63d986c69606ba4c9e8561f114eb19c190b5bfa612184bcd301a101565a6b70c  /srv/nfs/b3/data_random.bin
+63d986c69606ba4c9e8561f114eb19c190b5bfa612184bcd301a101565a6b70c  /mnt/nfs-b3/data_random.bin

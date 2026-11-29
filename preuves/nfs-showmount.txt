@@ -1,0 +1,2 @@
+Export list for localhost:
+/srv/nfs/b3 127.0.0.1

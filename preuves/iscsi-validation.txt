@@ -1,0 +1,7 @@
+Stockage bloc iSCSI - B3 - Sun Nov 29 05:48:37 PM CET 2026
+total 101M
+drwx------ 2 root root  16K Nov 29 17:45 lost+found
+-rw-r--r-- 1 root root   59 Nov 29 17:48 test_iscsi.txt
+-rw-r--r-- 1 root root 100M Nov 29 17:50 test_perf.bin
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdb        2.0G  101M  1.7G   6% /mnt/iscsi-lun

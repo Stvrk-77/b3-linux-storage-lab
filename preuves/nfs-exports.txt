@@ -1,0 +1,1 @@
+/srv/nfs/b3   	127.0.0.1(sync,wdelay,hide,no_subtree_check,sec=sys,rw,secure,root_squash,no_all_squash)

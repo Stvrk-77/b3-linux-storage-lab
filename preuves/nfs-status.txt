@@ -1,0 +1,17 @@
+● nfs-server.service - NFS server and services
+     Loaded: loaded (/usr/lib/systemd/system/nfs-server.service; enabled; preset: enabled)
+    Drop-In: /run/systemd/generator/nfs-server.service.d
+             └─order-with-mounts.conf
+     Active: active (exited) since Sun 2026-11-29 13:39:21 CET; 21min ago
+ Invocation: [identifiant masqué]
+       Docs: man:rpc.nfsd(8)
+             man:exportfs(8)
+    Process: 851 ExecStartPre=/usr/sbin/exportfs -r (code=exited, status=0/SUCCESS)
+    Process: 854 ExecStart=/bin/sh -c /usr/sbin/nfsdctl autostart || /usr/sbin/rpc.nfsd (code=exited, status=0/SUCCESS)
+   Main PID: 854 (code=exited, status=0/SUCCESS)
+   Mem peak: 1.9M
+        CPU: 97ms
+
+Nov 29 13:39:21 debian-lab systemd[1]: Starting nfs-server.service - NFS server and services...
+Nov 29 13:39:21 debian-lab sh[855]: nfsdctl: lockd configuration failure
+Nov 29 13:39:21 debian-lab systemd[1]: Finished nfs-server.service - NFS server and services.

@@ -1,6 +1,0 @@
-total 16
-drwxrws--- 3 root     b3-students 4096 Nov 29 17:18 .
-drwxr-xr-x 3 root     root        4096 Nov 29 14:33 ..
-drwxrws--- 2 etudiant b3-students 4096 Nov 29 15:04 test_samba
--rw-rw---- 1 etudiant b3-students   29 Nov 29 17:18 test_windows.txt
-Fichier cree depuis Windows

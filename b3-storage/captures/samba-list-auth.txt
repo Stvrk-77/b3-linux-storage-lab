@@ -1,9 +1,0 @@
-Password for [WORKGROUP\etudiant]:
-
-	Sharename       Type      Comment
-	---------       ----      -------
-	print$          Disk      Printer Drivers
-	b3              Disk      Partage B3 Informatique
-	IPC$            IPC       IPC Service (Samba 4.22.11-Debian-4.22.11+dfsg-0+deb13u1)
-	etudiant        Disk      Home Directories
-SMB1 disabled -- no workgroup available

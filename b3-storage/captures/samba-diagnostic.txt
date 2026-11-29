@@ -1,9 +1,0 @@
-etudiant : etudiant b3-students
-uid=1001(etudiant) gid=1002(etudiant) groups=1002(etudiant),1001(b3-students)
-[b3]
-	comment = Partage B3 Informatique
-	create mask = 0660
-	directory mask = 0770
-	path = /srv/samba/b3
-	read only = No
-	valid users = @b3-students

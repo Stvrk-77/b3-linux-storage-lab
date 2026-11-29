@@ -1,8 +1,0 @@
-  File: /srv/samba/b3/test_samba/hostname_client.txt
-  Size: 5         	Blocks: 8          IO Block: 4096   regular file
-Device: 8,1	Inode: 652904      Links: 1
-Access: (0660/-rw-rw----)  Uid: ( 1001/etudiant)   Gid: ( 1001/b3-students)
-Access: 2026-11-29 15:06:36.800815977 +0100
-Modify: 2026-11-29 15:06:24.494960640 +0100
-Change: 2026-11-29 15:06:24.489216745 +0100
- Birth: 2026-11-29 15:04:09.293617259 +0100

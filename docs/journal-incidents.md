@@ -2,7 +2,7 @@
 
 | Incident observé | Hypothèses et vérifications | Solution / résultat |
 |---|---|---|
-| NFS : Permission denied à l'écriture | Répertoire root:root 0755 ; root_squash actif ; fichier existant root:root 0644 | Chown du répertoire et du fichier vers stark ; écriture sans sudo réussie |
+| NFS : Permission denied à l'écriture | Répertoire root:root 0755 ; root_squash actif ; fichier existant root:root 0644 | Chown du répertoire et du fichier vers utilisateur-lab ; écriture sans sudo réussie |
 | NFS : lecture root_file.txt refusée via NFS | stat : root:root 0600 ; exportfs -v : root_squash | Comportement de sécurité attendu ; sudo cat local réussi, pas de désactivation de root_squash |
 | NFS : montage absent | findmnt vide ; serveur actif et export présent ; redémarrage possible mais non établi | Remontage manuel réussi ; pas de fstab configuré |
 | showmount introuvable | Commande absente du PATH utilisateur | Utilisation de sudo /usr/sbin/showmount -e localhost |

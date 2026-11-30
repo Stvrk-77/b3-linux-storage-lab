@@ -4,4 +4,4 @@ sda      8:0    0   20G  0 disk
 ├─sda2   8:2    0    1K  0 part 
 └─sda5   8:5    0  1.1G  0 part [SWAP]
 sdb      8:16   0    2G  0 disk 
-sr0     11:0    1 1024M  1 rom  
+sr0     11:0    1 1024M  1 rom

@@ -19,7 +19,7 @@ sudo du -h /srv/iscsi/lun0.img
 df -h /
 ```
 
-Résultats : targetcli-fb 2.1.53, open-iscsi 2.1.11 ; services actifs. Image 2 Gio ; initiateur `iqn.1993-08.org.debian:01:43119baf87a8`.
+Résultats : targetcli-fb 2.1.53, open-iscsi 2.1.11 ; services actifs. Image 2 Gio ; initiateur `iqn.1993-08.org.debian:01:000000000001`.
 
 ## Configuration du target
 
@@ -33,7 +33,7 @@ Dans targetcli :
 /backstores/fileio create lun0 /srv/iscsi/lun0.img 2G
 /iscsi create iqn.2026-11.com.b3lab:target01
 /iscsi/iqn.2026-11.com.b3lab:target01/tpg1/luns create /backstores/fileio/lun0
-/iscsi/iqn.2026-11.com.b3lab:target01/tpg1/acls create iqn.1993-08.org.debian:01:43119baf87a8
+/iscsi/iqn.2026-11.com.b3lab:target01/tpg1/acls create iqn.1993-08.org.debian:01:000000000001
 /iscsi/iqn.2026-11.com.b3lab:target01/tpg1/portals delete 0.0.0.0 3260
 /iscsi/iqn.2026-11.com.b3lab:target01/tpg1/portals create 127.0.0.1 3260
 ls
@@ -49,7 +49,6 @@ sudo ss -lntp | grep 3260
 
 Résultats : LUN 0 mappée en rw, ACL unique, portail loopback 3260/TCP, configuration sauvegardée. Restriction à localhost ajoutée pour ce laboratoire sans CHAP ; l'IQN n'est pas un secret d'authentification. Restauration automatique au démarrage non vérifiée.
 
-![Configuration target](../captures/iscsi-target-config.png)
 
 ## Découverte et connexion
 
@@ -81,9 +80,8 @@ df -h /mnt/iscsi-lun
 ls -la /mnt/iscsi-lun
 ```
 
-Aucune signature détectée avant formatage. EXT4 créé : 524 288 blocs de 4 Kio, 131 072 inodes, journal 64 Mio, UUID `a8d3f2c5-3986-406c-b1d4-f7208ccd7335`. Montage rw réussi ; lost+found présent. 536 Kio utilisés, 1,8 Gio disponibles initialement.
+Aucune signature détectée avant formatage. EXT4 créé : 524 288 blocs de 4 Kio, 131 072 inodes, journal 64 Mio, UUID `00000000-0000-4000-8000-000000000001`. Montage rw réussi ; lost+found présent. 536 Kio utilisés, 1,8 Gio disponibles initialement.
 
-![Session et disque](../captures/iscsi-session.png)
 
 ## Validation
 
@@ -97,9 +95,7 @@ ls -lh /mnt/iscsi-lun
 
 Lecture et écriture réussies. `dd` : 100+0 records in/out, 104857600 octets, 2.83285 s, 37.0 MB/s. Après test : 101 Mio utilisés, 1,7 Gio disponibles, 6 %. Mesure unique en boucle locale avec synchronisation finale, pas un benchmark de SAN distant.
 
-![Validation](../captures/iscsi-validation.png)
 
-![Mesure initiale conservée dans un fichier texte](../captures/iscsi-performance.png)
 
 ## Preuves TXT sur la VM
 

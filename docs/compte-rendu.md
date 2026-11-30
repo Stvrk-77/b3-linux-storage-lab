@@ -1,7 +1,7 @@
 # Compte rendu — Stockage et sauvegarde, jour 1
 
 **B3 Informatique — Infrastructure systèmes et réseaux**  
-**Laboratoire :** Debian 13 (VirtualBox), hôte `vbox`, utilisateur `stark`  
+**Laboratoire :** Debian 13 (VirtualBox), hôte `debian-lab`, utilisateur `utilisateur-lab`  
 **Dates des manipulations :** novembre 2026
 
 ## Objectif et périmètre
@@ -11,9 +11,9 @@ Mettre en œuvre et valider trois technologies de stockage : NFS, SMB/Samba et i
 ## Architecture
 
 - Serveur et client Linux sur la même VM ; NFS et iSCSI utilisent la boucle locale.
-- Samba : client Linux local et client Windows via le réseau de laboratoire (Debian 192.10.10.33, Windows 192.10.10.1).
+- Samba : client Linux local et client Windows via le réseau de laboratoire (Debian 192.0.2.33, Windows 192.0.2.1).
 - Disque système `/dev/sda` de 20 Gio ; LUN iSCSI de 2 Gio adossée à `/srv/iscsi/lun0.img`.
-- Le réseau 192.10.10.0/24 utilisé dans ce laboratoire n'est pas une plage privée RFC 1918 ; en production, choisir un adressage adapté.
+- Les adresses du réseau de laboratoire ont été remplacées par des adresses d’exemple.
 
 ## Résultats
 
@@ -25,11 +25,11 @@ Mettre en œuvre et valider trois technologies de stockage : NFS, SMB/Samba et i
 
 ## Documentation
 
-- [NFS : commandes et résultats](commandes/nfs.md)
-- [Samba : commandes et résultats](commandes/samba.md)
-- [iSCSI : commandes et résultats](commandes/iscsi.md)
-- [Journal des incidents](incidents/journal-incidents.md)
-- [Tableau comparatif](comparatif-nfs-smb-iscsi.md)
+- [NFS : commandes et résultats](nfs.md)
+- [Samba : commandes et résultats](samba.md)
+- [iSCSI : commandes et résultats](iscsi.md)
+- [Journal des incidents](journal-incidents.md)
+- [Tableau comparatif](comparatif.md)
 
 ## Conclusion
 
@@ -37,4 +37,4 @@ Les trois solutions sont opérationnelles dans les conditions du laboratoire. NF
 
 ## Pièces justificatives
 
-Les neuf captures PNG et les 29 fichiers TXT originaux transmis depuis la VM sont inclus dans `captures/`. Les fiches de commandes présentent les résultats abrégés observés pendant le TP.
+Les [sorties de commandes anonymisées](../preuves/) documentent les validations du laboratoire. Les fiches de commandes présentent les résultats abrégés observés pendant le TP.

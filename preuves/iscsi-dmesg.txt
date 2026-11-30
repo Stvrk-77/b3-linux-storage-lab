@@ -8,4 +8,4 @@
 [ 2974.117909] sd 3:0:0:0: [sdb] Preferred minimum I/O size 512 bytes
 [ 2974.117917] sd 3:0:0:0: [sdb] Optimal transfer size 8388608 bytes
 [ 2974.166737] sd 3:0:0:0: [sdb] Attached SCSI disk
-[ 3271.923142] EXT4-fs (sdb): mounted filesystem a8d3f2c5-3986-406c-b1d4-f7208ccd7335 r/w with ordered data mode. Quota mode: none.
+[ 3271.923142] EXT4-fs (sdb): mounted filesystem 00000000-0000-4000-8000-000000000001 r/w with ordered data mode. Quota mode: none.

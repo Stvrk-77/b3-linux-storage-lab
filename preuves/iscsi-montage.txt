@@ -1,9 +1,9 @@
 NAME   FSTYPE FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
 sda                                                                           
-├─sda1 ext4   1.0         16997656-1336-4f69-9aae-27cc2516e5ef    8.4G    49% /
+├─sda1 ext4   1.0         00000000-0000-4000-8000-000000000001    8.4G    49% /
 ├─sda2                                                                        
-└─sda5 swap   1           3e4855ed-b634-4e62-a831-dfe2e6bc360c                [SWAP]
-sdb    ext4   1.0         a8d3f2c5-3986-406c-b1d4-f7208ccd7335    1.8G     0% /mnt/iscsi-lun
+└─sda5 swap   1           00000000-0000-4000-8000-000000000001                [SWAP]
+sdb    ext4   1.0         00000000-0000-4000-8000-000000000001    1.8G     0% /mnt/iscsi-lun
 sr0                                                                           
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sdb        2.0G  536K  1.8G   1% /mnt/iscsi-lun

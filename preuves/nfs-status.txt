@@ -3,7 +3,7 @@
     Drop-In: /run/systemd/generator/nfs-server.service.d
              └─order-with-mounts.conf
      Active: active (exited) since Sun 2026-11-29 13:39:21 CET; 21min ago
- Invocation: c8e63c5186cc4b39bfff506c74e87c71
+ Invocation: [identifiant masqué]
        Docs: man:rpc.nfsd(8)
              man:exportfs(8)
     Process: 851 ExecStartPre=/usr/sbin/exportfs -r (code=exited, status=0/SUCCESS)
@@ -12,6 +12,6 @@
    Mem peak: 1.9M
         CPU: 97ms
 
-Nov 29 13:39:21 vbox systemd[1]: Starting nfs-server.service - NFS server and services...
-Nov 29 13:39:21 vbox sh[855]: nfsdctl: lockd configuration failure
-Nov 29 13:39:21 vbox systemd[1]: Finished nfs-server.service - NFS server and services.
+Nov 29 13:39:21 debian-lab systemd[1]: Starting nfs-server.service - NFS server and services...
+Nov 29 13:39:21 debian-lab sh[855]: nfsdctl: lockd configuration failure
+Nov 29 13:39:21 debian-lab systemd[1]: Finished nfs-server.service - NFS server and services.

@@ -42,7 +42,6 @@ sudo ss -lntup | grep smbd
 
 Résultats : Samba 4.22.11, configuration chargée correctement, smbd et nmbd actifs. TCP 445/139 et UDP 137/138. SGID (2770) fait hériter le groupe aux nouveaux objets. L'identité Unix et le compte Samba sont nécessaires ; aucun mot de passe n'est reproduit.
 
-![Services Samba](../captures/samba-services-status.png)
 
 ## Tests Linux
 
@@ -75,16 +74,15 @@ id etudiant
 testparm -s 2>/dev/null | grep -A 10 '^\[b3\]'
 ```
 
-Résultats : partage visible avec et sans authentification (visibilité ≠ accès), SMB1 désactivé. Transfert de 5 octets, contenu `vbox`, diff vide, empreintes identiques. Fichier etudiant:b3-students, 0660 ; répertoire 2770. Le groupe b3-students est bien présent.
+Résultats : partage visible avec et sans authentification (visibilité ≠ accès), SMB1 désactivé. Transfert de 5 octets, contenu `debian-lab`, diff vide, empreintes identiques. Fichier etudiant:b3-students, 0660 ; répertoire 2770. Le groupe b3-students est bien présent.
 
-![Liste des partages](../captures/samba-list-partages.png)
 
 ## Client Windows (PowerShell)
 
 ```powershell
-Test-NetConnection -ComputerName 192.10.10.33 -Port 445
+Test-NetConnection -ComputerName 192.0.2.33 -Port 445
 net use
-net use Z: \\192.10.10.33\b3 /user:WORKGROUP\etudiant *
+net use Z: \\192.0.2.33\b3 /user:WORKGROUP\etudiant *
 "Fichier cree depuis Windows" | Set-Content Z:\test_windows.txt
 explorer Z:\
 ```
@@ -98,7 +96,6 @@ sudo cat /srv/samba/b3/test_windows.txt
 
 Résultat : fichier de 29 octets, etudiant:b3-students, 0660, texte attendu.
 
-![Lecteur réseau Windows](../captures/samba-acces-windows.png)
 
 ## Preuves TXT sur la VM
 

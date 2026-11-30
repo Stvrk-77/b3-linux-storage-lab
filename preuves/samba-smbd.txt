@@ -1,7 +1,7 @@
 ● smbd.service - Samba SMB Daemon
      Loaded: loaded (/usr/lib/systemd/system/smbd.service; enabled; preset: enabled)
      Active: active (running) since Sun 2026-11-29 14:28:05 CET; 2min 55s ago
- Invocation: d8c47491f3f04b3abb689f69fe5544ee
+ Invocation: [identifiant masqué]
        Docs: man:smbd(8)
              man:samba(7)
              man:smb.conf(5)

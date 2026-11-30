@@ -8,7 +8,7 @@ Target: iqn.2026-11.com.b3lab:target01 (non-flash)
 		**********
 		Iface Name: default
 		Iface Transport: tcp
-		Iface Initiatorname: iqn.1993-08.org.debian:01:43119baf87a8
+		Iface Initiatorname: iqn.1993-08.org.debian:01:000000000001
 		Iface IPaddress: 127.0.0.1
 		Iface HWaddress: default
 		Iface Netdev: default

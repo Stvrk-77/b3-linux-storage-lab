@@ -29,17 +29,15 @@ findmnt /mnt/nfs-b3
 
 Résultats : export vers 127.0.0.1, service enabled et active (exited), montage NFS 4.2 en rw sur TCP. L'état exited est normal pour cette unité de démarrage.
 
-![Export et montage](../captures/nfs-showmount-findmnt.png)
 
-![Service NFS](../captures/nfs-service-status.png)
 
 ## Tests et permissions
 
 ```bash
 cat /mnt/nfs-b3/readme.txt
 diff /srv/nfs/b3/readme.txt /mnt/nfs-b3/readme.txt
-sudo chown stark:stark /srv/nfs/b3
-sudo chown stark:stark /srv/nfs/b3/client_test.txt
+sudo chown utilisateur-lab:utilisateur-lab /srv/nfs/b3
+sudo chown utilisateur-lab:utilisateur-lab /srv/nfs/b3/client_test.txt
 touch /mnt/nfs-b3/test_stark.txt
 echo "Écrit depuis le client NFS - $(date)" | tee /mnt/nfs-b3/client_test.txt
 cat /srv/nfs/b3/client_test.txt
@@ -51,7 +49,7 @@ sudo stat /mnt/nfs-b3/root_file.txt
 sudo cat /srv/nfs/b3/root_file.txt
 ```
 
-Lecture : `Fichier de test NFS - B3 Informatique`. Diff sans sortie. Écriture réussie après correction des propriétaires et utilisation de stark sans sudo. Les deux SHA-256 du fichier de 5 Mio sont identiques : `63d986c69606ba4c9e8561f114eb19c190b5bfa612184bcd301a101565a6b70c`.
+Lecture : `Fichier de test NFS - B3 Informatique`. Diff sans sortie. Écriture réussie après correction des propriétaires et utilisation de utilisateur-lab sans sudo. Les deux SHA-256 du fichier de 5 Mio sont identiques : `63d986c69606ba4c9e8561f114eb19c190b5bfa612184bcd301a101565a6b70c`.
 
 `id` : UID/GID 1000. `readme.txt` : root:root, 0644. `root_file.txt` : root:root, 0600 ; lecture via NFS refusée même avec sudo, lecture locale avec sudo réussie (fichier vide). Root squash transforme l'identité de la requête root, pas le propriétaire enregistré du fichier.
 
